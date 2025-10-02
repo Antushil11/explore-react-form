@@ -1,5 +1,6 @@
 import './App.css'
 import ControlledField from './assets/components/ControlledField/ControlledField'
+import FamilyTree from './assets/components/FamilyTree/FamilyTree'
 import FormAction from './assets/components/FormAction/FormAction'
 import HookForm from './assets/components/HookForm/HookForm'
 import ProductManagment from './assets/components/ProductManagment/ProductManagment'
@@ -26,7 +27,8 @@ function App() {
        {/* <HookForm></HookForm>
         */}
 
-        <ProductManagment></ProductManagment>
+        {/* <ProductManagment></ProductManagment> */}
+        <FamilyTree></FamilyTree>
       
     </>
   )
